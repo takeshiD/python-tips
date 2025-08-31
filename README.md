@@ -1,0 +1,9 @@
+# 小ネタ集
+- 先頭のスペース、インデントの削除
+- listよりもsetが速いぞ
+- bisect
+- heapq
+- lru_cache
+- pathlib
+- timeit
+- deepcopy
